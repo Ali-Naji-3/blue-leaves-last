@@ -1,0 +1,15 @@
+{
+  "name": "blue-leaves-last",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": { "three": "0.180.0" },
+  "devDependencies": { "@types/three": "0.180.0", "typescript": "5.9.3", "vite": "7.1.12" }
+}
